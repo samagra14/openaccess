@@ -1,0 +1,14 @@
+README.md
+  h_8e5ccf3e73a69b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "2ce26000336a9a0e4d8277aefaf692fe775a3e12",
+  "prompts": {},
+  "humans": {
+    "h_8e5ccf3e73a69b": {
+      "author": "Samagra Sharma <samagra14@gmail.com>"
+    }
+  }
+}
